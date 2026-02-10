@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonGear | Checkout</title>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="../index.html">Neon<span>Gear</span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+
+      <div class="nav__links" id="navLinks">
+        <a href="./products.html">Productos</a>
+        <a href="./contact.html">Contacto</a>
+        <a class="cart-link" href="./cart.html">
+          Carrito <span class="cart-badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Checkout</h2>
+        <p>Completá tus datos y confirmá tu pedido.</p>
+      </div>
+
+      <div class="checkout-layout">
+        <!-- FORM -->
+        <section class="card checkout-box">
+          <h3>Datos de envío</h3>
+
+          <form id="checkoutForm" class="form">
+            <div class="form__row">
+              <div class="form__field">
+                <label for="fullName">Nombre y apellido</label>
+                <input id="fullName" name="fullName" type="text" placeholder="Ej: Julio Ybañez" required />
+              </div>
+
+              <div class="form__field">
+                <label for="phone">Teléfono</label>
+                <input id="phone" name="phone" type="tel" placeholder="Ej: 0981 123 456" required />
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label for="email">Correo</label>
+                <input id="email" name="email" type="email" placeholder="Ej: correo@gmail.com" required />
+              </div>
+
+              <div class="form__field">
+                <label for="city">Ciudad</label>
+                <input id="city" name="city" type="text" placeholder="Ej: Asunción" required />
+              </div>
+            </div>
+
+            <div class="form__field">
+              <label for="address">Dirección</label>
+              <input id="address" name="address" type="text" placeholder="Ej: Av. Mariscal López 1234" required />
+            </div>
+
+            <div class="form__field">
+              <label for="notes">Notas (opcional)</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Ej: Entregar por la tarde..."></textarea>
+            </div>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label for="payment">Método de pago</label>
+                <select id="payment" name="payment" required>
+                  <option value="">Seleccionar</option>
+                  <option value="transferencia">Transferencia</option>
+                  <option value="tarjeta">Tarjeta</option>
+                  <option value="contraentrega">Contra entrega</option>
+                </select>
+              </div>
+
+              <div class="form__field">
+                <label for="shipping">Envío</label>
+                <select id="shipping" name="shipping" required>
+                  <option value="standard">Standard (₲ 25.000 si subtotal &lt; ₲ 500.000)</option>
+                  <option value="express">Express (₲ 45.000)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form__actions">
+              <a class="btn btn--ghost" href="./cart.html">Volver al carrito</a>
+              <button class="btn btn--primary" type="submit">Confirmar pedido</button>
+            </div>
+
+            <div id="formMsg" class="form-msg" style="display:none;"></div>
+          </form>
+        </section>
+
+        <!-- SUMMARY -->
+        <aside class="card summary">
+          <h3>Resumen del pedido</h3>
+
+          <div id="summaryItems" class="summary-items">
+            <!-- JS inyecta items -->
+          </div>
+
+          <div class="summary__divider"></div>
+
+          <div class="summary__row">
+            <span class="muted">Subtotal</span>
+            <strong id="subtotal">₲ 0</strong>
+          </div>
+
+          <div class="summary__row">
+            <span class="muted">Envío</span>
+            <strong id="shippingCost">₲ 0</strong>
+          </div>
+
+          <div class="summary__divider"></div>
+
+          <div class="summary__row">
+            <span>Total</span>
+            <strong id="total">₲ 0</strong>
+          </div>
+
+          <p class="muted" style="margin-top:.8rem; font-size:.9rem;">
+            * Checkout simulado (frontend). Luego se integra con backend/pagos.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo" href="../index.html">Neon<span>Gear</span></a>
+        <p class="muted">Accesorios gamer para elevar tu performance.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="./products.html">Productos</a>
+        <a href="./cart.html">Carrito</a>
+        <a href="./contact.html">Contacto</a>
+      </div>
+
+      <div>
+        <p class="muted">© <span id="year"></span> NeonGear</p>
+        <p class="muted">Asunción, Paraguay</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonGear | Accesorios Gamer</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/styles.css" />
+
+  <!-- Fuente (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header / Navbar -->
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="./index.html">Neon<span>Gear</span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+
+      <div class="nav__links" id="navLinks">
+        <a href="./pages/products.html">Productos</a>
+        <a href="./pages/contact.html">Contacto</a>
+        <a class="cart-link" href="./pages/cart.html">
+          Carrito <span class="cart-badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="chip">⚡ Accesorios gamer premium</p>
+          <h1>Mejorá tu setup con <span class="accent">NeonGear</span></h1>
+          <p class="hero__subtitle">
+            Teclados mecánicos, mouses, headsets, mousepads y más. Envíos rápidos y precios competitivos.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="./pages/products.html">Ver catálogo</a>
+            <a class="btn btn--ghost" href="#featured">Destacados</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>+500</strong>
+              <span>ventas</span>
+            </div>
+            <div class="stat">
+              <strong>24/7</strong>
+              <span>soporte</span>
+            </div>
+            <div class="stat">
+              <strong>PY</strong>
+              <span>envíos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="hero__card-top">
+            <span class="badge">Nuevo</span>
+            <span class="badge badge--soft">RGB</span>
+          </div>
+          <div class="hero__card-img" aria-label="Imagen de producto destacada">
+            <!-- Si aún no tenés imágenes, dejá este bloque vacío (placeholder) -->
+          </div>
+          <div class="hero__card-info">
+            <h3>Teclado mecánico TKL RGB</h3>
+            <p>Switches mecánicos + iluminación por tecla.</p>
+            <a href="./pages/products.html" class="link">Explorar productos →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Categorías</h2>
+          <p>Elegí lo que necesitás para tu setup.</p>
+        </div>
+
+        <div class="grid grid--cats">
+          <a class="card card--cat" href="./pages/products.html#teclados">
+            <h3>Teclados</h3><p>TKL • 60% • Full</p>
+          </a>
+          <a class="card card--cat" href="./pages/products.html#mouses">
+            <h3>Mouses</h3><p>DPI alto • FPS</p>
+          </a>
+          <a class="card card--cat" href="./pages/products.html#headsets">
+            <h3>Headsets</h3><p>7.1 • Mic pro</p>
+          </a>
+          <a class="card card--cat" href="./pages/products.html#mousepads">
+            <h3>Mousepads</h3><p>Control • Speed</p>
+          </a>
+          <a class="card card--cat" href="./pages/products.html#sillas">
+            <h3>Sillas</h3><p>Ergonomía</p>
+          </a>
+          <a class="card card--cat" href="./pages/products.html#controles">
+            <h3>Controles</h3><p>PC • Consola</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destacados (renderizado por JS) -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section__head">
+          <h2>Destacados</h2>
+          <p>Productos populares esta semana.</p>
+        </div>
+
+        <div class="grid grid--products" id="featuredGrid">
+          <!-- JS inyecta cards acá -->
+        </div>
+
+        <div class="center">
+          <a class="btn btn--primary" href="./pages/products.html">Ver todos los productos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="grid grid--benefits">
+          <div class="card">
+            <h3>Envíos rápidos</h3>
+            <p>Despachos ágiles y seguimiento del pedido.</p>
+          </div>
+          <div class="card">
+            <h3>Pagos simples</h3>
+            <p>Transferencia, tarjeta y opciones locales (según integración futura).</p>
+          </div>
+          <div class="card">
+            <h3>Garantía</h3>
+            <p>Comprá con tranquilidad: soporte y cambios.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo" href="./index.html">Neon<span>Gear</span></a>
+        <p class="muted">Accesorios gamer para elevar tu performance.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="./pages/products.html">Productos</a>
+        <a href="./pages/cart.html">Carrito</a>
+        <a href="./pages/contact.html">Contacto</a>
+      </div>
+
+      <div>
+        <p class="muted">© <span id="year"></span> NeonGear</p>
+        <p class="muted">Asunción, Paraguay</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

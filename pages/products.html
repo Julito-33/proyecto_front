@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonGear | Productos</title>
+
+  <meta name="description" content="Catálogo de accesorios gamer: teclados, mouses, headsets y más." />
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="logo" href="../index.html" aria-label="Ir al inicio">Neon<span>Gear</span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+
+      <div class="nav__links" id="navLinks">
+        <a href="./products.html" aria-current="page">Productos</a>
+        <a href="./contact.html">Contacto</a>
+        <a class="cart-link" href="./cart.html">
+          Carrito <span class="cart-badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="section">
+    <div class="container">
+      <header class="section__head">
+        <h2>Catálogo</h2>
+        <p>Filtrá por categoría, buscá por nombre/marca y ordená por precio.</p>
+      </header>
+
+      <!-- FILTROS + BUSCADOR + ORDEN -->
+      <section class="filters card" aria-label="Filtros del catálogo">
+        <div class="filters__row">
+          <!-- Categorías -->
+          <div class="filters__left">
+            <p class="muted" style="margin-bottom:.5rem;">Categorías</p>
+            <div class="filters__chips" id="categoryChips" role="group" aria-label="Categorías">
+              <!-- JS inyecta chips -->
+            </div>
+          </div>
+
+          <!-- Controles -->
+          <div class="filters__right">
+            <div class="filters__control">
+              <label class="sr-only" for="searchInput">Buscar</label>
+              <input
+                id="searchInput"
+                class="search-input"
+                type="search"
+                placeholder="Buscar teclado, mouse, headset..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="filters__control">
+              <label class="sr-only" for="sortSelect">Ordenar</label>
+              <select id="sortSelect" class="select-input" aria-label="Ordenar productos">
+                <option value="relevance">Relevancia</option>
+                <option value="price-asc">Precio: menor → mayor</option>
+                <option value="price-desc">Precio: mayor → menor</option>
+                <option value="name-asc">Nombre: A → Z</option>
+                <option value="name-desc">Nombre: Z → A</option>
+              </select>
+            </div>
+
+            <button class="btn btn--ghost btn--sm" id="clearSearchBtn" type="button">
+              Limpiar
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- GRID DE PRODUCTOS -->
+      <section style="margin-top: 1.5rem;" aria-label="Listado de productos">
+        <div class="grid grid--products" id="productsGrid" aria-live="polite">
+          <!-- JS renderiza productos acá -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo" href="../index.html">Neon<span>Gear</span></a>
+        <p class="muted">Accesorios gamer para elevar tu performance.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="./products.html">Productos</a>
+        <a href="./cart.html">Carrito</a>
+        <a href="./contact.html">Contacto</a>
+      </div>
+
+      <div>
+        <p class="muted">© <span id="year"></span> NeonGear</p>
+        <p class="muted">Asunción, Paraguay</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script type="module" src="../js/products.js"></script>
+</body>
+</html>

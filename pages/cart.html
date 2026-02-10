@@ -1,0 +1,111 @@
+<!-- pages/cart.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonGear | Carrito</title>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="../index.html">Neon<span>Gear</span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+
+      <div class="nav__links" id="navLinks">
+        <a href="./products.html">Productos</a>
+        <a href="./contact.html">Contacto</a>
+        <a class="cart-link" href="./cart.html">
+          Carrito <span class="cart-badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Tu carrito</h2>
+        <p>Revisá tus productos, ajustá cantidades y finalizá la compra.</p>
+      </div>
+
+      <div class="cart-layout">
+        <!-- Lista -->
+        <section class="card cart-box">
+          <div class="cart-box__head">
+            <h3>Productos</h3>
+            <button class="btn btn--ghost btn--sm" id="clearCartBtn">Vaciar carrito</button>
+          </div>
+
+          <div id="cartItems">
+            <!-- JS inyecta items -->
+          </div>
+
+          <div class="cart-empty card" id="cartEmpty" style="display:none;">
+            <p class="muted">Tu carrito está vacío.</p>
+            <a class="btn btn--primary" href="./products.html">Ir al catálogo</a>
+          </div>
+        </section>
+
+        <!-- Resumen -->
+        <aside class="card summary">
+          <h3>Resumen</h3>
+
+          <div class="summary__row">
+            <span class="muted">Subtotal</span>
+            <strong id="subtotal">₲ 0</strong>
+          </div>
+
+          <div class="summary__row">
+            <span class="muted">Envío</span>
+            <strong id="shipping">₲ 0</strong>
+          </div>
+
+          <div class="summary__divider"></div>
+
+          <div class="summary__row">
+            <span>Total</span>
+            <strong id="total">₲ 0</strong>
+          </div>
+
+          <a class="btn btn--primary summary__cta" href="./checkout.html">Finalizar compra</a>
+          <a class="btn btn--ghost summary__cta" href="./products.html">Seguir comprando</a>
+
+          <p class="muted" style="margin-top: .8rem; font-size:.9rem;">
+            * Checkout simulado por ahora (frontend).
+          </p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo" href="../index.html">Neon<span>Gear</span></a>
+        <p class="muted">Accesorios gamer para elevar tu performance.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="./products.html">Productos</a>
+        <a href="./cart.html">Carrito</a>
+        <a href="./contact.html">Contacto</a>
+      </div>
+
+      <div>
+        <p class="muted">© <span id="year"></span> NeonGear</p>
+        <p class="muted">Asunción, Paraguay</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/cart.js"></script>
+</body>
+</html>

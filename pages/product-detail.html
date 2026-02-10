@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonGear | Producto</title>
+
+  <meta name="description" content="Detalle de producto NeonGear: accesorios gamer premium." />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="../index.html">Neon<span>Gear</span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+
+      <div class="nav__links" id="navLinks">
+        <a href="./products.html">Productos</a>
+        <a href="./contact.html">Contacto</a>
+        <a class="cart-link" href="./cart.html">
+          Carrito <span class="cart-badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <nav class="breadcrumbs">
+        <a href="../index.html">Inicio</a>
+        <span class="muted">/</span>
+        <a href="./products.html">Productos</a>
+        <span class="muted">/</span>
+        <span id="crumbName" class="muted">Producto</span>
+      </nav>
+
+      <section class="product-page card" id="productPage" style="margin-top: 1rem;">
+        <!-- JS inyecta contenido -->
+      </section>
+
+      <section class="section" style="padding-bottom:0;">
+        <div class="section__head">
+          <h2>Relacionados</h2>
+          <p>Accesorios similares para tu setup.</p>
+        </div>
+        <div class="grid grid--products" id="relatedGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo" href="../index.html">Neon<span>Gear</span></a>
+        <p class="muted">Accesorios gamer para elevar tu performance.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="./products.html">Productos</a>
+        <a href="./cart.html">Carrito</a>
+        <a href="./contact.html">Contacto</a>
+      </div>
+
+      <div>
+        <p class="muted">© <span id="year"></span> NeonGear</p>
+        <p class="muted">Asunción, Paraguay</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/product-detail.js"></script>
+</body>
+</html>
